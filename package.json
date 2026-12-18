@@ -1,0 +1,24 @@
+{
+  "name": "lunchtime",
+  "version": "2.0.0",
+  "description": "점심시간 대소동",
+  "scripts": {
+    "test": "node tests/play.mjs",
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc && vite build --config build.config.mjs",
+    "test:milk": "node tests/milk.mjs",
+    "test:input": "node tests/input.mjs"
+  },
+  "license": "UNLICENSED",
+  "type": "module",
+  "dependencies": {
+    "@fontsource/jua": "^5.3.1",
+    "phaser": "3.90"
+  },
+  "devDependencies": {
+    "playwright": "1.56",
+    "prettier": "^3.10.3",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8"
+  }
+}

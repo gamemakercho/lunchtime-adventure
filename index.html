@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <title>점심시간 대소동</title>
+    <link rel="icon" href="data:," />
+    <style>
+      * {
+        box-sizing: border-box;
+        touch-action: none;
+        user-select: none;
+        -webkit-user-select: none;
+        -webkit-tap-highlight-color: transparent;
+      }
+      body {
+        margin: 0;
+        overflow: hidden;
+        background: #312437;
+        color: #fff6de;
+        font:
+          26px Jua,
+          sans-serif;
+      }
+      canvas,
+      #load,
+      #rotate {
+        position: fixed;
+        inset: 0;
+        margin: auto;
+        width: min(100vw, 160dvh) !important;
+        height: min(100dvh, 62.5vw) !important;
+      }
+      #load,
+      #rotate {
+        display: grid;
+        place-content: center;
+        text-align: center;
+        background: #443345;
+        z-index: 2;
+      }
+      #rotate {
+        display: none;
+      }
+      @media (orientation: portrait) {
+        #rotate {
+          display: grid;
+          width: 100vw !important;
+          height: 100dvh !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="load">급식실 문을 여는 중…</div>
+    <div id="rotate">↻<br />화면을 가로로 돌려 주세요</div>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,47 @@
+{
+  "requiredFlaps": {
+    "gableTop": [
+      "roofLeft",
+      "roofRight"
+    ],
+    "brickStraw": [
+      "topLeft",
+      "topRight",
+      "bottomLeft",
+      "bottomRight"
+    ]
+  },
+  "requiredFinish": {
+    "gableTop": [
+      "base"
+    ],
+    "brickStraw": [
+      "edge"
+    ]
+  },
+  "preparedStates": {
+    "gableTop": {
+      "straw": false
+    },
+    "brickStraw": {
+      "straw": true
+    }
+  },
+  "destinations": {
+    "gableTop": "milk",
+    "brickStraw": "milk"
+  },
+  "strawTarget": "straw",
+  "destinationLabels": {
+    "milk": "종이팩",
+    "brick": "사각팩",
+    "straw": "빨대",
+    "trash": "일반 쓰레기"
+  },
+  "returnOrder": [
+    "food",
+    "tools",
+    "tray"
+  ],
+  "sharedTools": true
+}
